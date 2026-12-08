@@ -76,7 +76,13 @@
    ],
    "signos": "12",
    "signo_simple": "1",
-   "signo_valor": "1"
+   "signo_valor": "1",
+   "resultado": "1-2",
+   "signo_real": "2",
+   "acierto": true,
+   "acierto_simple": false,
+   "acierto_valor": false,
+   "fallo": "igualado"
   },
   {
    "n": 2,
@@ -132,7 +138,12 @@
    ],
    "signos": "1",
    "signo_simple": "1",
-   "signo_valor": "1"
+   "signo_valor": "1",
+   "resultado": "2-1",
+   "signo_real": "1",
+   "acierto": true,
+   "acierto_simple": true,
+   "acierto_valor": true
   },
   {
    "n": 3,
@@ -188,7 +199,12 @@
    ],
    "signos": "1",
    "signo_simple": "1",
-   "signo_valor": "1"
+   "signo_valor": "1",
+   "resultado": "3-1",
+   "signo_real": "1",
+   "acierto": true,
+   "acierto_simple": true,
+   "acierto_valor": true
   },
   {
    "n": 4,
@@ -244,7 +260,12 @@
    ],
    "signos": "1",
    "signo_simple": "1",
-   "signo_valor": "1"
+   "signo_valor": "1",
+   "resultado": "4-1",
+   "signo_real": "1",
+   "acierto": true,
+   "acierto_simple": true,
+   "acierto_valor": true
   },
   {
    "n": 5,
@@ -300,7 +321,12 @@
    ],
    "signos": "1",
    "signo_simple": "1",
-   "signo_valor": "X"
+   "signo_valor": "X",
+   "resultado": "2-0",
+   "signo_real": "1",
+   "acierto": true,
+   "acierto_simple": true,
+   "acierto_valor": false
   },
   {
    "n": 6,
@@ -356,7 +382,13 @@
    ],
    "signos": "2",
    "signo_simple": "2",
-   "signo_valor": "2"
+   "signo_valor": "2",
+   "resultado": "1-1",
+   "signo_real": "X",
+   "acierto": false,
+   "acierto_simple": false,
+   "acierto_valor": false,
+   "fallo": "sorpresa"
   },
   {
    "n": 7,
@@ -412,7 +444,13 @@
    ],
    "signos": "1X",
    "signo_simple": "1",
-   "signo_valor": "1"
+   "signo_valor": "1",
+   "resultado": "0-3",
+   "signo_real": "2",
+   "acierto": false,
+   "acierto_simple": false,
+   "acierto_valor": false,
+   "fallo": "igualado"
   },
   {
    "n": 8,
@@ -468,7 +506,13 @@
    ],
    "signos": "1",
    "signo_simple": "1",
-   "signo_valor": "1"
+   "signo_valor": "1",
+   "resultado": "5-6",
+   "signo_real": "2",
+   "acierto": false,
+   "acierto_simple": false,
+   "acierto_valor": false,
+   "fallo": "sorpresa"
   },
   {
    "n": 9,
@@ -524,7 +568,12 @@
    ],
    "signos": "1",
    "signo_simple": "1",
-   "signo_valor": "X"
+   "signo_valor": "X",
+   "resultado": "4-3",
+   "signo_real": "1",
+   "acierto": true,
+   "acierto_simple": true,
+   "acierto_valor": false
   },
   {
    "n": 10,
@@ -580,7 +629,12 @@
    ],
    "signos": "1",
    "signo_simple": "1",
-   "signo_valor": "1"
+   "signo_valor": "1",
+   "resultado": "2-0",
+   "signo_real": "1",
+   "acierto": true,
+   "acierto_simple": true,
+   "acierto_valor": true
   },
   {
    "n": 11,
@@ -636,7 +690,13 @@
    ],
    "signos": "12",
    "signo_simple": "2",
-   "signo_valor": "X"
+   "signo_valor": "X",
+   "resultado": "0-0",
+   "signo_real": "X",
+   "acierto": false,
+   "acierto_simple": false,
+   "acierto_valor": true,
+   "fallo": "igualado"
   },
   {
    "n": 12,
@@ -677,7 +737,12 @@
    ],
    "signos": "1",
    "signo_simple": "1",
-   "signo_valor": "1"
+   "signo_valor": "1",
+   "resultado": "4-1",
+   "signo_real": "1",
+   "acierto": true,
+   "acierto_simple": true,
+   "acierto_valor": true
   },
   {
    "n": 13,
@@ -733,7 +798,13 @@
    ],
    "signos": "12",
    "signo_simple": "2",
-   "signo_valor": "2"
+   "signo_valor": "2",
+   "resultado": "0-0",
+   "signo_real": "X",
+   "acierto": false,
+   "acierto_simple": false,
+   "acierto_valor": false,
+   "fallo": "igualado"
   },
   {
    "n": 14,
@@ -789,7 +860,13 @@
    ],
    "signos": "1",
    "signo_simple": "1",
-   "signo_valor": "1"
+   "signo_valor": "1",
+   "resultado": "0-0",
+   "signo_real": "X",
+   "acierto": false,
+   "acierto_simple": false,
+   "acierto_valor": false,
+   "fallo": "igualado"
   },
   {
    "n": 15,
@@ -853,7 +930,9 @@
    },
    "goles_fuente": "cuotas",
    "signos": "M-0",
-   "p_signos": 0.1571
+   "p_signos": 0.1571,
+   "resultado": "6-1",
+   "signo_real": "1"
   }
  ],
  "resumen": {
@@ -1013,5 +1092,133 @@
    "diferencia": 0.061
   }
  ],
- "dia": 9
+ "dia": 9,
+ "revision": {
+  "revisado": "2026-12-08T00:19+00:00",
+  "estado": "ESCRUTADA",
+  "jugados": 14,
+  "aciertos": 8,
+  "aciertos_sin_dobles": 7,
+  "jugada": {
+   "columna1": 7,
+   "columna2": 6,
+   "premio": 0.0,
+   "coste": 1.5
+  },
+  "esperados": 8.58,
+  "p_igual_o_mas": 0.7338,
+  "pleno15": false,
+  "premio": 0.0,
+  "coste": 12.0,
+  "acertantes": [
+   {
+    "acierto": 15,
+    "acertantes": 0,
+    "premio": 0
+   },
+   {
+    "acierto": 14,
+    "acertantes": 0,
+    "premio": 0
+   },
+   {
+    "acierto": 13,
+    "acertantes": 77,
+    "premio": 3080.41
+   },
+   {
+    "acierto": 12,
+    "acertantes": 1280,
+    "premio": 185.31
+   },
+   {
+    "acierto": 11,
+    "acertantes": 11639,
+    "premio": 20.38
+   },
+   {
+    "acierto": 10,
+    "acertantes": 64580,
+    "premio": 4.41
+   }
+  ],
+  "fallos": [
+   {
+    "n": 1,
+    "partido": "RACING S. - DEPORTIVO",
+    "resultado": "1-2",
+    "puse": "1",
+    "salio": "2",
+    "prob": 0.341,
+    "tipo": "igualado",
+    "pista": null
+   },
+   {
+    "n": 6,
+    "partido": "ATH.CLUB - R.MADRID",
+    "resultado": "1-1",
+    "puse": "2",
+    "salio": "X",
+    "prob": 0.193,
+    "tipo": "sorpresa",
+    "pista": null
+   },
+   {
+    "n": 7,
+    "partido": "GETAFE - VALENCIA",
+    "resultado": "0-3",
+    "puse": "1",
+    "salio": "2",
+    "prob": 0.295,
+    "tipo": "igualado",
+    "pista": null
+   },
+   {
+    "n": 8,
+    "partido": "AT.MADRID - BETIS",
+    "resultado": "5-6",
+    "puse": "1",
+    "salio": "2",
+    "prob": 0.188,
+    "tipo": "sorpresa",
+    "pista": null
+   },
+   {
+    "n": 11,
+    "partido": "CEUTA - ALBACETE",
+    "resultado": "0-0",
+    "puse": "2",
+    "salio": "X",
+    "prob": 0.271,
+    "tipo": "igualado",
+    "pista": null
+   },
+   {
+    "n": 13,
+    "partido": "SABADELL - EIBAR",
+    "resultado": "0-0",
+    "puse": "2",
+    "salio": "X",
+    "prob": 0.297,
+    "tipo": "igualado",
+    "pista": null
+   },
+   {
+    "n": 14,
+    "partido": "SPORTING - GRANADA",
+    "resultado": "0-0",
+    "puse": "1",
+    "salio": "X",
+    "prob": 0.291,
+    "tipo": "igualado",
+    "pista": null
+   }
+  ],
+  "logloss": {
+   "final": 0.9508,
+   "mercado": 0.9784,
+   "losilla": 0.9549,
+   "publico": 1.0074
+  }
+ }
 }
