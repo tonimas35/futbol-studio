@@ -76,7 +76,13 @@
    ],
    "signos": "12",
    "signo_simple": "2",
-   "signo_valor": "2"
+   "signo_valor": "2",
+   "resultado": "3-3",
+   "signo_real": "X",
+   "acierto": false,
+   "acierto_simple": false,
+   "acierto_valor": false,
+   "fallo": "igualado"
   },
   {
    "n": 2,
@@ -132,7 +138,12 @@
    ],
    "signos": "1",
    "signo_simple": "1",
-   "signo_valor": "1"
+   "signo_valor": "1",
+   "resultado": "2-0",
+   "signo_real": "1",
+   "acierto": true,
+   "acierto_simple": true,
+   "acierto_valor": true
   },
   {
    "n": 3,
@@ -188,7 +199,12 @@
    ],
    "signos": "2",
    "signo_simple": "2",
-   "signo_valor": "2"
+   "signo_valor": "2",
+   "resultado": "0-6",
+   "signo_real": "2",
+   "acierto": true,
+   "acierto_simple": true,
+   "acierto_valor": true
   },
   {
    "n": 4,
@@ -244,7 +260,13 @@
    ],
    "signos": "1",
    "signo_simple": "1",
-   "signo_valor": "1"
+   "signo_valor": "1",
+   "resultado": "1-1",
+   "signo_real": "X",
+   "acierto": false,
+   "acierto_simple": false,
+   "acierto_valor": false,
+   "fallo": "sorpresa"
   },
   {
    "n": 5,
@@ -300,7 +322,13 @@
    ],
    "signos": "1",
    "signo_simple": "1",
-   "signo_valor": "1"
+   "signo_valor": "1",
+   "resultado": "2-2",
+   "signo_real": "X",
+   "acierto": false,
+   "acierto_simple": false,
+   "acierto_valor": false,
+   "fallo": "sorpresa"
   },
   {
    "n": 6,
@@ -356,7 +384,13 @@
    ],
    "signos": "2",
    "signo_simple": "2",
-   "signo_valor": "2"
+   "signo_valor": "2",
+   "resultado": "1-1",
+   "signo_real": "X",
+   "acierto": false,
+   "acierto_simple": false,
+   "acierto_valor": false,
+   "fallo": "igualado"
   },
   {
    "n": 7,
@@ -412,7 +446,12 @@
    ],
    "signos": "1",
    "signo_simple": "1",
-   "signo_valor": "1"
+   "signo_valor": "1",
+   "resultado": "2-0",
+   "signo_real": "1",
+   "acierto": true,
+   "acierto_simple": true,
+   "acierto_valor": true
   },
   {
    "n": 8,
@@ -468,7 +507,13 @@
    ],
    "signos": "12",
    "signo_simple": "2",
-   "signo_valor": "2"
+   "signo_valor": "2",
+   "resultado": "0-0",
+   "signo_real": "X",
+   "acierto": false,
+   "acierto_simple": false,
+   "acierto_valor": false,
+   "fallo": "igualado"
   },
   {
    "n": 9,
@@ -524,7 +569,12 @@
    ],
    "signos": "12",
    "signo_simple": "2",
-   "signo_valor": "2"
+   "signo_valor": "2",
+   "resultado": "1-4",
+   "signo_real": "2",
+   "acierto": true,
+   "acierto_simple": true,
+   "acierto_valor": true
   },
   {
    "n": 10,
@@ -580,7 +630,12 @@
    ],
    "signos": "1",
    "signo_simple": "1",
-   "signo_valor": "1"
+   "signo_valor": "1",
+   "resultado": "1-0",
+   "signo_real": "1",
+   "acierto": true,
+   "acierto_simple": true,
+   "acierto_valor": true
   },
   {
    "n": 11,
@@ -621,7 +676,12 @@
    ],
    "signos": "2",
    "signo_simple": "2",
-   "signo_valor": "2"
+   "signo_valor": "2",
+   "resultado": "1-2",
+   "signo_real": "2",
+   "acierto": true,
+   "acierto_simple": true,
+   "acierto_valor": true
   },
   {
    "n": 12,
@@ -662,7 +722,12 @@
    ],
    "signos": "2",
    "signo_simple": "2",
-   "signo_valor": "2"
+   "signo_valor": "2",
+   "resultado": "2-3",
+   "signo_real": "2",
+   "acierto": true,
+   "acierto_simple": true,
+   "acierto_valor": true
   },
   {
    "n": 13,
@@ -703,7 +768,13 @@
    ],
    "signos": "2",
    "signo_simple": "2",
-   "signo_valor": "X"
+   "signo_valor": "X",
+   "resultado": "0-0",
+   "signo_real": "X",
+   "acierto": false,
+   "acierto_simple": false,
+   "acierto_valor": true,
+   "fallo": "igualado"
   },
   {
    "n": 14,
@@ -744,7 +815,12 @@
    ],
    "signos": "12",
    "signo_simple": "1",
-   "signo_valor": "X"
+   "signo_valor": "X",
+   "resultado": "2-0",
+   "signo_real": "1",
+   "acierto": true,
+   "acierto_simple": true,
+   "acierto_valor": false
   },
   {
    "n": 15,
@@ -808,7 +884,9 @@
    },
    "goles_fuente": "cuotas",
    "signos": "M-0",
-   "p_signos": 0.3375
+   "p_signos": 0.3375,
+   "resultado": "5-0",
+   "signo_real": "1"
   }
  ],
  "resumen": {
@@ -919,5 +997,123 @@
    "diferencia": 0.064
   }
  ],
- "dia": 11
+ "dia": 11,
+ "revision": {
+  "revisado": "2026-12-14T02:20+00:00",
+  "estado": "ESCRUTADA",
+  "jugados": 14,
+  "aciertos": 8,
+  "aciertos_sin_dobles": 8,
+  "jugada": {
+   "columna1": 8,
+   "columna2": 8,
+   "premio": 0.0,
+   "coste": 1.5
+  },
+  "esperados": 9.62,
+  "p_igual_o_mas": 0.8981,
+  "pleno15": true,
+  "premio": 0.0,
+  "coste": 12.0,
+  "acertantes": [
+   {
+    "acierto": 15,
+    "acertantes": 15,
+    "premio": 119697.6
+   },
+   {
+    "acierto": 14,
+    "acertantes": 53,
+    "premio": 10853.79
+   },
+   {
+    "acierto": 13,
+    "acertantes": 1294,
+    "premio": 208.38
+   },
+   {
+    "acierto": 12,
+    "acertantes": 14926,
+    "premio": 18.07
+   },
+   {
+    "acierto": 11,
+    "acertantes": 86815,
+    "premio": 3.11
+   },
+   {
+    "acierto": 10,
+    "acertantes": 303875,
+    "premio": 0
+   }
+  ],
+  "fallos": [
+   {
+    "n": 1,
+    "partido": "LEVANTE - ALAVÉS",
+    "resultado": "3-3",
+    "puse": "2",
+    "salio": "X",
+    "prob": 0.283,
+    "tipo": "igualado",
+    "pista": null
+   },
+   {
+    "n": 4,
+    "partido": "BETIS - RACING S.",
+    "resultado": "1-1",
+    "puse": "1",
+    "salio": "X",
+    "prob": 0.178,
+    "tipo": "sorpresa",
+    "pista": null
+   },
+   {
+    "n": 5,
+    "partido": "AT.MADRID - VALENCIA",
+    "resultado": "2-2",
+    "puse": "1",
+    "salio": "X",
+    "prob": 0.162,
+    "tipo": "sorpresa",
+    "pista": null
+   },
+   {
+    "n": 6,
+    "partido": "DEPORTIVO - ATH.CLUB",
+    "resultado": "1-1",
+    "puse": "2",
+    "salio": "X",
+    "prob": 0.276,
+    "tipo": "igualado",
+    "pista": null
+   },
+   {
+    "n": 8,
+    "partido": "GRANADA - GIRONA",
+    "resultado": "0-0",
+    "puse": "2",
+    "salio": "X",
+    "prob": 0.293,
+    "tipo": "igualado",
+    "pista": null
+   },
+   {
+    "n": 13,
+    "partido": "R.SOCIEDAD (F) - AT.MADRID (F)",
+    "resultado": "0-0",
+    "puse": "2",
+    "salio": "X",
+    "prob": 0.266,
+    "tipo": "igualado",
+    "pista": null
+   }
+  ],
+  "logloss": {
+   "final": 0.8958,
+   "mercado": 0.9918,
+   "losilla": 0.9016,
+   "publico": 0.826
+  }
+ }
 }
