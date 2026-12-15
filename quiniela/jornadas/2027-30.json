@@ -1,0 +1,959 @@
+{
+ "temporada": 2027,
+ "jornada": 30,
+ "creado": "2026-12-15T08:17+00:00",
+ "dobles": 4,
+ "pesos": {
+  "mercado": 0.5486,
+  "losilla": 0.5382,
+  "publico": 0.0301,
+  "sesgo": [
+   0.0,
+   0.0545,
+   0.0487
+  ],
+  "solo_publico": {
+   "publico": 0.719,
+   "sesgo": [
+    0.0,
+    -0.033,
+    0.0269
+   ]
+  }
+ },
+ "partidos": [
+  {
+   "n": 1,
+   "local": "ANTEQUERA CF",
+   "visitante": "VILLARREAL",
+   "dia": "MAR",
+   "hora": "21:00",
+   "div": 3,
+   "forma": {
+    "local": "DDDVV",
+    "visitante": "VVVVV"
+   },
+   "espn": {
+    "id": "401938087",
+    "liga": "esp.copa_del_rey",
+    "partido": "Antequera CF - Villarreal",
+    "fecha": "2026-12-15T20:00Z",
+    "parecido": 1.0,
+    "local_id": "9449",
+    "visitante_id": "102"
+   },
+   "cuotas": {
+    "casa": "DraftKings",
+    "p": [
+     0.13584183673469385,
+     0.18112244897959182,
+     0.6830357142857143
+    ],
+    "linea": 3.5,
+    "p_mas": 0.4111714507370054
+   },
+   "fuentes": {
+    "mercado": [
+     0.1358,
+     0.1811,
+     0.683
+    ],
+    "losilla": [
+     0.1353,
+     0.1909,
+     0.6738
+    ],
+    "publico": [
+     0.14,
+     0.1,
+     0.76
+    ]
+   },
+   "prob": [
+    0.1132,
+    0.1668,
+    0.72
+   ],
+   "signos": "2",
+   "signo_simple": "2",
+   "signo_valor": "2"
+  },
+  {
+   "n": 2,
+   "local": "R.ZARAGOZA",
+   "visitante": "BARCELONA",
+   "dia": "MAR",
+   "hora": "21:00",
+   "div": 3,
+   "forma": {
+    "local": "EDDVV",
+    "visitante": "VVVVV"
+   },
+   "espn": {
+    "id": "401938080",
+    "liga": "esp.copa_del_rey",
+    "partido": "Real Zaragoza - Barcelona",
+    "fecha": "2026-12-15T20:00Z",
+    "parecido": 1.0,
+    "local_id": "91",
+    "visitante_id": "83"
+   },
+   "cuotas": {
+    "casa": "DraftKings",
+    "p": [
+     0.05030635278942277,
+     0.07352466946146405,
+     0.8761689777491132
+    ],
+    "linea": 4.5,
+    "p_mas": 0.4592085979482169
+   },
+   "fuentes": {
+    "mercado": [
+     0.0503,
+     0.0735,
+     0.8762
+    ],
+    "losilla": [
+     0.0467,
+     0.0916,
+     0.8617
+    ],
+    "publico": [
+     0.13,
+     0.1,
+     0.77
+    ]
+   },
+   "prob": [
+    0.0353,
+    0.0654,
+    0.8994
+   ],
+   "signos": "2",
+   "signo_simple": "2",
+   "signo_valor": "2"
+  },
+  {
+   "n": 3,
+   "local": "CARTAGENA",
+   "visitante": "SEVILLA",
+   "dia": "MAR",
+   "hora": "21:00",
+   "div": 3,
+   "forma": {
+    "local": "VDVVV",
+    "visitante": "EVVVE"
+   },
+   "espn": {
+    "id": "401938072",
+    "liga": "esp.copa_del_rey",
+    "partido": "FC Cartagena - Sevilla",
+    "fecha": "2026-12-15T20:00Z",
+    "parecido": 1.0,
+    "local_id": "5419",
+    "visitante_id": "243"
+   },
+   "cuotas": {
+    "casa": "DraftKings",
+    "p": [
+     0.19141252006420548,
+     0.21268057784911718,
+     0.5959069020866774
+    ],
+    "linea": 2.5,
+    "p_mas": 0.6067415730337079
+   },
+   "fuentes": {
+    "mercado": [
+     0.1914,
+     0.2127,
+     0.5959
+    ],
+    "losilla": [
+     0.1776,
+     0.2233,
+     0.5991
+    ],
+    "publico": [
+     0.14,
+     0.15,
+     0.71
+    ]
+   },
+   "prob": [
+    0.1607,
+    0.2038,
+    0.6355
+   ],
+   "signos": "2",
+   "signo_simple": "2",
+   "signo_valor": "2"
+  },
+  {
+   "n": 4,
+   "local": "CASTELLÓN",
+   "visitante": "ALBACETE",
+   "dia": "MIE",
+   "hora": "19:00",
+   "div": 2,
+   "forma": {
+    "local": "EVVVV",
+    "visitante": "DVVEE"
+   },
+   "espn": {
+    "id": "401938088",
+    "liga": "esp.copa_del_rey",
+    "partido": "Castellón - Albacete",
+    "fecha": "2026-12-16T18:00Z",
+    "parecido": 1.0,
+    "local_id": "4438",
+    "visitante_id": "2737"
+   },
+   "cuotas": {
+    "casa": "DraftKings",
+    "p": [
+     0.6111111111111112,
+     0.21604938271604937,
+     0.1728395061728395
+    ],
+    "linea": 2.5,
+    "p_mas": 0.5689655172413793
+   },
+   "fuentes": {
+    "mercado": [
+     0.6111,
+     0.216,
+     0.1728
+    ],
+    "losilla": [
+     0.6131,
+     0.2158,
+     0.1711
+    ],
+    "publico": [
+     0.65,
+     0.19,
+     0.16
+    ]
+   },
+   "prob": [
+    0.6324,
+    0.2074,
+    0.1602
+   ],
+   "signos": "1",
+   "signo_simple": "1",
+   "signo_valor": "1"
+  },
+  {
+   "n": 5,
+   "local": "AROSA SC",
+   "visitante": "AT.MADRID",
+   "dia": "MIE",
+   "hora": "21:00",
+   "div": 3,
+   "forma": {
+    "local": "DDVV",
+    "visitante": "VDDEE"
+   },
+   "espn": {
+    "id": "401938081",
+    "liga": "esp.copa_del_rey",
+    "partido": "Arosa - Atlético Madrid",
+    "fecha": "2026-12-16T20:00Z",
+    "parecido": 1.0,
+    "local_id": "22080",
+    "visitante_id": "1068"
+   },
+   "cuotas": {
+    "casa": "DraftKings",
+    "p": [
+     0.0561447286338116,
+     0.09544603867747972,
+     0.8484092326887086
+    ],
+    "linea": 3.5,
+    "p_mas": 0.5157232704402516
+   },
+   "fuentes": {
+    "mercado": [
+     0.0561,
+     0.0954,
+     0.8484
+    ],
+    "losilla": [
+     0.0589,
+     0.1146,
+     0.8265
+    ],
+    "publico": [
+     0.13,
+     0.09,
+     0.78
+    ]
+   },
+   "prob": [
+    0.0428,
+    0.0855,
+    0.8717
+   ],
+   "signos": "2",
+   "signo_simple": "2",
+   "signo_valor": "2"
+  },
+  {
+   "n": 6,
+   "local": "R.MAJADAHONDA",
+   "visitante": "OSASUNA",
+   "dia": "MIE",
+   "hora": "21:00",
+   "div": 3,
+   "forma": {
+    "local": "DEVVV",
+    "visitante": "VEVVD"
+   },
+   "espn": {
+    "id": "401938067",
+    "liga": "esp.copa_del_rey",
+    "partido": "Rayo Majadahonda - Osasuna",
+    "fecha": "2026-12-16T20:00Z",
+    "parecido": 0.848,
+    "local_id": "9028",
+    "visitante_id": "97"
+   },
+   "cuotas": {
+    "casa": "DraftKings",
+    "p": [
+     0.2391304347826087,
+     0.2391304347826087,
+     0.5217391304347826
+    ],
+    "linea": 2.5,
+    "p_mas": 0.550561797752809
+   },
+   "fuentes": {
+    "mercado": [
+     0.2391,
+     0.2391,
+     0.5217
+    ],
+    "losilla": [
+     0.2325,
+     0.2461,
+     0.5214
+    ],
+    "publico": [
+     0.17,
+     0.18,
+     0.65
+    ]
+   },
+   "prob": [
+    0.2136,
+    0.233,
+    0.5534
+   ],
+   "signos": "2",
+   "signo_simple": "2",
+   "signo_valor": "2"
+  },
+  {
+   "n": 7,
+   "local": "SANT ANDREU",
+   "visitante": "VALENCIA",
+   "dia": "MIE",
+   "hora": "21:00",
+   "div": 3,
+   "forma": {
+    "local": "VDEVV",
+    "visitante": "VEVVE"
+   },
+   "espn": {
+    "id": "401938069",
+    "liga": "esp.copa_del_rey",
+    "partido": "Sant Andreu - Valencia",
+    "fecha": "2026-12-16T20:00Z",
+    "parecido": 1.0,
+    "local_id": "5424",
+    "visitante_id": "94"
+   },
+   "cuotas": {
+    "casa": "DraftKings",
+    "p": [
+     0.24833949411096037,
+     0.2619471376238897,
+     0.48971336826515
+    ],
+    "linea": 2.5,
+    "p_mas": 0.5052301255230125
+   },
+   "fuentes": {
+    "mercado": [
+     0.2483,
+     0.2619,
+     0.4897
+    ],
+    "losilla": [
+     0.2426,
+     0.2657,
+     0.4917
+    ],
+    "publico": [
+     0.17,
+     0.17,
+     0.66
+    ]
+   },
+   "prob": [
+    0.224,
+    0.2558,
+    0.5201
+   ],
+   "signos": "X2",
+   "signo_simple": "2",
+   "signo_valor": "X"
+  },
+  {
+   "n": 8,
+   "local": "MIRANDÉS",
+   "visitante": "DEPORTIVO",
+   "dia": "MIE",
+   "hora": "21:00",
+   "div": 3,
+   "forma": {
+    "local": "VEVVV",
+    "visitante": "DDVVE"
+   },
+   "espn": {
+    "id": "401938084",
+    "liga": "esp.copa_del_rey",
+    "partido": "Mirandés - Deportivo",
+    "fecha": "2026-12-16T20:00Z",
+    "parecido": 1.0,
+    "local_id": "4515",
+    "visitante_id": "90"
+   },
+   "cuotas": {
+    "casa": "DraftKings",
+    "p": [
+     0.28348852217202913,
+     0.25324974647367937,
+     0.46326173135429155
+    ],
+    "linea": 2.5,
+    "p_mas": 0.5599461158509206
+   },
+   "fuentes": {
+    "mercado": [
+     0.2835,
+     0.2532,
+     0.4633
+    ],
+    "losilla": [
+     0.2681,
+     0.2605,
+     0.4714
+    ],
+    "publico": [
+     0.24,
+     0.23,
+     0.53
+    ]
+   },
+   "prob": [
+    0.2575,
+    0.2513,
+    0.4912
+   ],
+   "signos": "12",
+   "signo_simple": "2",
+   "signo_valor": "2"
+  },
+  {
+   "n": 9,
+   "local": "CÁDIZ",
+   "visitante": "SPORTING",
+   "dia": "JUE",
+   "hora": "19:00",
+   "div": 2,
+   "forma": {
+    "local": "VDVDE",
+    "visitante": "DDVEE"
+   },
+   "espn": {
+    "id": "401938068",
+    "liga": "esp.copa_del_rey",
+    "partido": "Cádiz - Sporting Gijón",
+    "fecha": "2026-12-17T18:00Z",
+    "parecido": 0.838,
+    "local_id": "3842",
+    "visitante_id": "3788"
+   },
+   "fuentes": {
+    "losilla": [
+     0.4438,
+     0.3036,
+     0.2526
+    ],
+    "publico": [
+     0.39,
+     0.28,
+     0.33
+    ]
+   },
+   "prob": [
+    0.4428,
+    0.3065,
+    0.2507
+   ],
+   "signos": "1X",
+   "signo_simple": "1",
+   "signo_valor": "X"
+  },
+  {
+   "n": 10,
+   "local": "GRANADA",
+   "visitante": "ATH.CLUB",
+   "dia": "JUE",
+   "hora": "21:00",
+   "div": 2,
+   "forma": {
+    "local": "VVEDE",
+    "visitante": "VVEVE"
+   },
+   "espn": {
+    "id": "401938070",
+    "liga": "esp.copa_del_rey",
+    "partido": "Granada - Athletic Club",
+    "fecha": "2026-12-17T20:00Z",
+    "parecido": 1.0,
+    "local_id": "3747",
+    "visitante_id": "93"
+   },
+   "fuentes": {
+    "losilla": [
+     0.295,
+     0.2612,
+     0.4438
+    ],
+    "publico": [
+     0.2,
+     0.19,
+     0.61
+    ]
+   },
+   "prob": [
+    0.2765,
+    0.2555,
+    0.468
+   ],
+   "signos": "12",
+   "signo_simple": "2",
+   "signo_valor": "X"
+  },
+  {
+   "n": 11,
+   "local": "AVILA",
+   "visitante": "R.MADRID",
+   "dia": "JUE",
+   "hora": "21:00",
+   "div": 3,
+   "forma": {
+    "local": "DVVVV",
+    "visitante": "DVEVV"
+   },
+   "espn": {
+    "id": "401938083",
+    "liga": "esp.copa_del_rey",
+    "partido": "Real Ávila - Real Madrid",
+    "fecha": "2026-12-17T20:00Z",
+    "parecido": 0.958,
+    "local_id": "22439",
+    "visitante_id": "86"
+   },
+   "fuentes": {
+    "losilla": [
+     0.0551,
+     0.155,
+     0.7899
+    ],
+    "publico": [
+     0.1,
+     0.09,
+     0.81
+    ]
+   },
+   "prob": [
+    0.0409,
+    0.1326,
+    0.8265
+   ],
+   "signos": "2",
+   "signo_simple": "2",
+   "signo_valor": "2"
+  },
+  {
+   "n": 12,
+   "local": "PANATHINAIKOS",
+   "visitante": "BRIGHTON",
+   "dia": "JUE",
+   "hora": "21:00",
+   "div": 5,
+   "forma": {
+    "local": "DVVDV",
+    "visitante": "DEEEV"
+   },
+   "espn": {
+    "id": "401915616",
+    "liga": "uefa.europa.conf",
+    "partido": "Panathinaikos - Brighton & Hove Albion",
+    "fecha": "2026-12-17T20:00Z",
+    "parecido": 0.894,
+    "local_id": "443",
+    "visitante_id": "331"
+   },
+   "cuotas": {
+    "casa": "DraftKings",
+    "p": [
+     0.23096304591265399,
+     0.2525195968645017,
+     0.5165173572228443
+    ],
+    "linea": 2.5,
+    "p_mas": 0.5306122448979592
+   },
+   "fuentes": {
+    "mercado": [
+     0.231,
+     0.2525,
+     0.5165
+    ],
+    "losilla": [
+     0.2343,
+     0.2576,
+     0.5081
+    ],
+    "publico": [
+     0.29,
+     0.3,
+     0.41
+    ]
+   },
+   "prob": [
+    0.2141,
+    0.2501,
+    0.5358
+   ],
+   "signos": "2",
+   "signo_simple": "2",
+   "signo_valor": "2"
+  },
+  {
+   "n": 13,
+   "local": "ATALANTA",
+   "visitante": "MJALLBY",
+   "dia": "JUE",
+   "hora": "21:00",
+   "div": 5,
+   "forma": {
+    "local": "VVEVV",
+    "visitante": "EEDDD"
+   },
+   "espn": {
+    "id": "401915626",
+    "liga": "uefa.europa.conf",
+    "partido": "Atalanta - Mjällby AIF",
+    "fecha": "2026-12-17T20:00Z",
+    "parecido": 0.895,
+    "local_id": "105",
+    "visitante_id": "20301"
+   },
+   "cuotas": {
+    "casa": "DraftKings",
+    "p": [
+     0.7985257985257985,
+     0.12776412776412777,
+     0.07371007371007371
+    ],
+    "linea": 3.5,
+    "p_mas": 0.5052301255230125
+   },
+   "fuentes": {
+    "mercado": [
+     0.7985,
+     0.1278,
+     0.0737
+    ],
+    "losilla": [
+     0.7958,
+     0.1302,
+     0.074
+    ],
+    "publico": [
+     0.77,
+     0.14,
+     0.09
+    ]
+   },
+   "prob": [
+    0.8246,
+    0.1143,
+    0.0612
+   ],
+   "signos": "1",
+   "signo_simple": "1",
+   "signo_valor": "1"
+  },
+  {
+   "n": 14,
+   "local": "GENT",
+   "visitante": "BRANN",
+   "dia": "JUE",
+   "hora": "21:00",
+   "div": 5,
+   "forma": {
+    "local": "DEDVE",
+    "visitante": "DVDVD"
+   },
+   "espn": {
+    "id": "401915618",
+    "liga": "uefa.europa.conf",
+    "partido": "KAA Gent - SK Brann",
+    "fecha": "2026-12-17T20:00Z",
+    "parecido": 0.875,
+    "local_id": "3611",
+    "visitante_id": "620"
+   },
+   "cuotas": {
+    "casa": "DraftKings",
+    "p": [
+     0.5739846634478841,
+     0.22247467575499386,
+     0.20354066079712205
+    ],
+    "linea": 3.5,
+    "p_mas": 0.4193548387096774
+   },
+   "fuentes": {
+    "mercado": [
+     0.574,
+     0.2225,
+     0.2035
+    ],
+    "losilla": [
+     0.5675,
+     0.2262,
+     0.2063
+    ],
+    "publico": [
+     0.52,
+     0.27,
+     0.21
+    ]
+   },
+   "prob": [
+    0.5845,
+    0.2193,
+    0.1961
+   ],
+   "signos": "1",
+   "signo_simple": "1",
+   "signo_valor": "1"
+  },
+  {
+   "n": 15,
+   "local": "AJAX",
+   "visitante": "GETAFE",
+   "dia": "JUE",
+   "hora": "21:00",
+   "div": 5,
+   "forma": {
+    "local": "EVVDV",
+    "visitante": "EDDVD"
+   },
+   "espn": {
+    "id": "401915731",
+    "liga": "uefa.europa.conf",
+    "partido": "Ajax Amsterdam - Getafe",
+    "fecha": "2026-12-17T20:00Z",
+    "parecido": 0.86,
+    "local_id": "139",
+    "visitante_id": "2922"
+   },
+   "cuotas": {
+    "casa": "DraftKings",
+    "p": [
+     0.6591928251121076,
+     0.19431988041853515,
+     0.14648729446935727
+    ],
+    "linea": 2.5,
+    "p_mas": 0.599271402550091
+   },
+   "fuentes": {
+    "mercado": [
+     0.6592,
+     0.1943,
+     0.1465
+    ]
+   },
+   "prob": [
+    0.6735,
+    0.1886,
+    0.1379
+   ],
+   "goles_esperados": [
+    2.21,
+    0.89
+   ],
+   "goles": {
+    "L": [
+     0.1096,
+     0.2423,
+     0.2679,
+     0.3802
+    ],
+    "V": [
+     0.4103,
+     0.3655,
+     0.1628,
+     0.0614
+    ]
+   },
+   "goles_fuente": "cuotas",
+   "signos": "M-0",
+   "p_signos": 0.156
+  }
+ ],
+ "resumen": {
+  "esperados": 10.1,
+  "p10": 0.6572,
+  "p11": 0.4187,
+  "p12": 0.1976,
+  "p14": 0.008684,
+  "apuestas": 16,
+  "coste": 12.0
+ },
+ "resumen_simple": {
+  "esperados": 9.01,
+  "p10": 0.3933,
+  "p11": 0.1908,
+  "p12": 0.0657,
+  "p14": 0.001419,
+  "apuestas": 1,
+  "coste": 1.5
+ },
+ "resumen_valor": {
+  "esperados": 8.39,
+  "p10": 0.2533,
+  "p11": 0.0977,
+  "p12": 0.0253,
+  "p14": 0.000264,
+  "apuestas": 1,
+  "coste": 1.5
+ },
+ "valor": [
+  {
+   "n": 3,
+   "signo": "X",
+   "prob": 0.204,
+   "publico": 0.15,
+   "ratio": 1.36
+  },
+  {
+   "n": 7,
+   "signo": "1",
+   "prob": 0.224,
+   "publico": 0.17,
+   "ratio": 1.32
+  },
+  {
+   "n": 7,
+   "signo": "X",
+   "prob": 0.256,
+   "publico": 0.17,
+   "ratio": 1.5
+  },
+  {
+   "n": 10,
+   "signo": "1",
+   "prob": 0.277,
+   "publico": 0.2,
+   "ratio": 1.38
+  },
+  {
+   "n": 10,
+   "signo": "X",
+   "prob": 0.256,
+   "publico": 0.19,
+   "ratio": 1.34
+  },
+  {
+   "n": 12,
+   "signo": "2",
+   "prob": 0.536,
+   "publico": 0.41,
+   "ratio": 1.31
+  }
+ ],
+ "inflados": [
+  {
+   "n": 10,
+   "signo": "2",
+   "prob": 0.468,
+   "publico": 0.61,
+   "diferencia": 0.142
+  },
+  {
+   "n": 7,
+   "signo": "2",
+   "prob": 0.52,
+   "publico": 0.66,
+   "diferencia": 0.14
+  },
+  {
+   "n": 6,
+   "signo": "2",
+   "prob": 0.553,
+   "publico": 0.65,
+   "diferencia": 0.097
+  },
+  {
+   "n": 2,
+   "signo": "1",
+   "prob": 0.035,
+   "publico": 0.13,
+   "diferencia": 0.095
+  },
+  {
+   "n": 5,
+   "signo": "1",
+   "prob": 0.043,
+   "publico": 0.13,
+   "diferencia": 0.087
+  },
+  {
+   "n": 9,
+   "signo": "2",
+   "prob": 0.251,
+   "publico": 0.33,
+   "diferencia": 0.079
+  },
+  {
+   "n": 12,
+   "signo": "1",
+   "prob": 0.214,
+   "publico": 0.29,
+   "diferencia": 0.076
+  },
+  {
+   "n": 3,
+   "signo": "2",
+   "prob": 0.635,
+   "publico": 0.71,
+   "diferencia": 0.075
+  }
+ ],
+ "dia": 12
+}
