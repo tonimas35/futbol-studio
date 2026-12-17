@@ -1,19 +1,19 @@
 {
  "pesos": {
-  "mercado": 0.5486,
-  "losilla": 0.5382,
-  "publico": 0.0301,
+  "mercado": 0.5475,
+  "losilla": 0.5407,
+  "publico": 0.0296,
   "sesgo": [
    0.0,
-   0.0545,
+   0.0552,
    0.0487
   ],
   "solo_publico": {
-   "publico": 0.719,
+   "publico": 0.7206,
    "sesgo": [
     0.0,
-    -0.033,
-    0.0269
+    -0.0315,
+    0.0279
    ]
   }
  },
@@ -358,6 +358,35 @@
      "logloss": 0.8734,
      "brier": 0.5094,
      "acierto": 0.6169
+    }
+   }
+  },
+  {
+   "fecha": "2026-12-17T22:34+00:00",
+   "filas": 13776,
+   "jornadas_propias": 12,
+   "pesos": {
+    "mercado": 0.5475,
+    "losilla": 0.5407,
+    "publico": 0.0296,
+    "sesgo": [
+     0.0,
+     0.0552,
+     0.0487
+    ]
+   },
+   "evaluacion": {
+    "historico": {
+     "n": 3000,
+     "logloss": 0.9388,
+     "brier": 0.5558,
+     "acierto": 0.5573
+    },
+    "registro": {
+     "n": 168,
+     "logloss": 0.8687,
+     "brier": 0.5072,
+     "acierto": 0.619
     }
    }
   }
